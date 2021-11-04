@@ -73,8 +73,8 @@ Now, there is `(p8)` that precedes the command line prompt, meaning the virtuale
 ```
 
 ## Installing pomdp-py
-### Troubleshooting 11/3/2021
-With pomdp-py version 1.3.0.1, just running `pip install pomdp-py` gives errors:
+
+With pomdp-py version 1.3.0.1, just running `pip install pomdp-py` may give error:
 ```
   ERROR: Command errored out with exit status 1:
    command: 'C:\Users\kaiyu\Projects\p8\Scripts\python.exe' -c 'import io, os, sys, setuptools, tokenize; sys.argv[0] = '"'"'C:\\Users\\kaiyu\\AppData\\Local\\Temp\\pip-install-dihg9eb3\\pomdp-py_461c90125d194435b18594ff90f66b09\\setup.py'"'"'; __file__='"'"'C:\\Users\\kaiyu\\AppData\\Local\\Temp\\pip-install-dihg9eb3\\pomdp-py_461c90125d194435b18594ff90f66b09\\setup.py'"'"';f = getattr(tokenize, '"'"'open'"'"', open)(__file__) if os.path.exists(__file__) else io.StringIO('"'"'from setuptools import setup; setup()'"'"');code = f.read().replace('"'"'\r\n'"'"', '"'"'\n'"'"');f.close();exec(compile(code, __file__, '"'"'exec'"'"'))' egg_info --egg-base 'C:\Users\kaiyu\AppData\Local\Temp\pip-pip-egg-info-as99j__8'
